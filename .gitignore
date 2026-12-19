@@ -1,0 +1,19 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# AWS & SSH Keys
+*.pem
+*.key
+.aws/
+
+# Ansible
+*.retry
+
+# OS / Editor
+.DS_Store
+.vscode/
