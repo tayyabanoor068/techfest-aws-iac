@@ -14,6 +14,11 @@ jobs:
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
 
+      - name: Create dummy SSH key for validation
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keygen -t rsa -b 2048 -f ~/.ssh/techfest-key -N ""
+
       - name: Terraform Init
         run: terraform init -backend=false
         working-directory: ./terraform
